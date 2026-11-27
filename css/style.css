@@ -1,0 +1,344 @@
+
+/* Student: Erick Lanchipa */
+/* Class: ITN260-601 Web Technologies */
+/* Semester: Fall 12/06/2026 */
+/* Final Project - CyberSafe: Cybersecurity Awareness Quiz */
+
+
+
+
+/* --- Global Reset --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* --- Page setup --- */
+body {
+    margin: 0;
+    font-family:Arial, sans-serif;
+    background: linear-gradient(135deg, #164e87 0%, #246eb9 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* --- Main White Card Container --- */
+.app-container {
+    width: 100%;
+    max-width: 540px;
+    margin: 40px auto;
+    padding: 30px 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* --- Header Section --- */
+.main-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+.main-header h1 {
+    color: #164e87;
+    font-size: 24px;
+    margin-bottom: 6px;
+}
+
+.main-header p {
+    color: #666666;
+    font-size: 13px;
+}
+
+.main-nav {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.main-nav a {
+    color: #164e87;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    
+}
+
+
+.main-nav a:hover {
+    text-decoration: underline;
+}
+
+
+
+/* --- Loading Spinner --- */
+.loading-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px 0;
+    color: #164e87;
+    font-size: 14px;
+    font-weight: bold;
+   
+    
+}
+
+.spinner {
+    width: 38px;
+    height: 38px;
+    border: 4px solid #e6e6e6;
+    border-top: 4px solid #164e87;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 10px;
+   
+    
+}
+
+@keyframes spin {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* --- Quiz & Extra Sections --- */
+.quiz-form, .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 12px 0;
+    
+}
+
+.quiz-form, label{
+    font-size: 14px;
+    font-weight: bold;
+    color: #333333;
+    
+}
+
+.quiz-form input, .quiz-form select {
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 14px;
+    
+}
+
+.btn-primary {
+    background-color: #164e87;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+}
+
+.btn-primary:hover {
+    background-color: #246eb9;
+}
+
+
+.btn-small {
+    background-color: #f4f8fc;
+    color: #164e87;
+    border: 1px solid #164e87;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-small:hover {
+    background-color: #164e87;
+    color: white;
+}
+
+.quiz-status, .section-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+
+.quiz-status {
+    background-color: #f4f8fc;
+    padding: 8px 12px;
+    border-radius: 6px;
+    color: #164e87;
+    font-size: 13px;
+    font-weight: bold;
+
+}
+
+.question-heading {
+    font-size: 16px;
+    color: #222222;
+   
+}
+
+.option-btn {
+    text-align: left;
+    padding: 10px 12px;
+    background-color: #f9fbfd;
+    border: 1px solid #d0dced;
+    border-radius: 6px;
+    font-size: 13px;
+    cursor: pointer;
+  
+}
+
+.option-btn:hover:not(:disabled) {
+    background-color: #e8f1fa;
+    border-color: #164e87;
+
+  
+}
+
+.option-btn.correct {
+    background-color: #d4edda;
+    border-color: #28a745;
+    color: #155724;
+    font-weight: bold;
+  
+}
+
+.option-btn.incorrect {
+    background-color: #f8d7da;
+    border-color: #dc3545;
+    color: #721c24;
+  
+}
+
+
+.feedback-box {
+    background-color: #f4f8fc;
+    border-left: 4px solid #164e87;
+    padding: 10px;
+    font-size: 13px;
+    margin-bottom: 12px;
+    
+  
+}
+
+.results-box {
+    text-align: center;
+}
+
+.score-highlight {
+    font-size: 26px;
+    font-weight: bold;
+    color: #164e87;
+    margin: 10px;
+}
+
+
+.info-section {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #e6e6e6;
+}
+
+
+.section-top h2 {
+    font-size: 16px;
+    color: #164e87;
+}
+
+.quote-text {
+    font-size: 13px;
+    font-style: italic;
+    background-color: #f4f8fc;
+    padding: 10px;
+    border-radius: 6px;
+    color: #444444;
+
+}
+
+.main-footer {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 12px;
+    color: #666666;
+}
+
+
+
+
+
+/* --- Result Display & Table --- */
+.result-container {
+    margin-top: 10px;
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    color: #333333;
+    
+}
+
+.data-table th {
+    background-color: #164e87;
+    color: white;
+    padding: 8px 10px;
+    text-align: left;
+    
+}
+
+
+.data-table td {
+    border-bottom: 1px solid #e6e6e6;
+    padding: 8px 10px;
+    text-align: left;
+    
+}
+
+.data-table tr:nth-child(even) {
+    background-color: #f4f8fc;
+}
+
+
+
+.data-table th:first-child,
+.data-table td:first-child {
+    width: 35px;
+    text-align: center;
+}
+
+
+/* --- Hide Elements --- */
+.hidden {
+    display: none !important;
+}
+
+
+
+/* --- Mobile Responsive Layout --- */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;         /* --- Smaller edge margins on phone screens --- */
+    }
+
+    .app-container {
+        padding: 20px 15px;
+    }
+
+
+}

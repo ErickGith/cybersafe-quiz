@@ -1,0 +1,155 @@
+<!-- Student: Erick Lanchipa -->
+<!-- Class: ITN260-601 Web Technologies -->
+<!-- Semester: Fall 12/06/2026 -->
+<!-- Final Project - CyberSafe: Cybersecurity Awareness Quiz -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Page Settings -->
+    <meta charset="UTF-8">
+
+    <!-- Mobile Responsiveness -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page Title -->
+    <title>CyberSafe | Cybersecurity Awareness Quiz</title>
+
+
+    <!-- Link to CSS File -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Main Content Container -->
+    <main class="app-container">
+
+        <!-- Header & Navigation Section -->
+        <header class="main-header">
+            <h1>CyberSafe Quiz</h1>
+            <p>Test your online safety and Cybersecurity awareness.</p>
+            <nav class="main-nav" aria-label="Main Navigation">
+                <a href="#quiz-section">Quiz</a>
+                <a href="#tip-section">Daily Tip</a>
+                <a href="#scores-section">Leaderboard</a>
+                
+            </nav>
+        </header>
+
+        <!-- Loading Spinner -->
+        <div id="loading" class="loading-container">
+            <div class="spinner"></div>
+            <p>Loading quiz questions...</p>   
+
+        </div>
+
+        <!-- Quiz Section -->
+        <section id="quiz-section" class="hidden">
+
+             <!--1. Start Screen-->
+            <div id="start-screen">
+                <form id="start-form" class="quiz-form">
+                    <label for="player-name">Your Name:</label>
+                    <input type="text" id="player-name" placeholder="Enter your name" required>
+
+                    <label for="topic-select">Select Topic:</label>
+                    <select id="topic-select">
+                        <option value="all">All Cybersecurity Topics</option>
+                        <option value="Phishing">Phishing &amp; Scams</option>
+                        <option value="Passwords">Passwords &amp; 2FA</option>
+                        <option value="Network">Network &amp; Device Safety</option>
+                    </select>
+
+                    <button type="submit" class="btn-primary">Start Quiz</button>
+                </form>
+            </div>
+
+
+            <!--2. Active Question Screen (Inner Div)-->
+            <div id="question-screen" class="hidden">
+                <div class="quiz-status">
+                    <span id="question-counter">Question 1 of 9</span>
+                    <span id="score-display">Score: 0</span>
+
+                </div>
+
+                <h2 id="question-text" class="question-heading">question-text here</h2>
+
+                <div id="options-container" class="options-list"></div>
+
+                <div id="feedback-box" class="feedback-box hidden">
+                    <p id="feedback-title"></p>
+                    <p id="feedback-explanation"></p>
+
+                </div>
+
+                <button type="button" id="next-btn" class="btn-primary hidden">Next Question</button>
+
+            </div>
+
+
+            <!--3. Results Screen (Inner Div)-->
+            <div id="results-screen" class="hidden results-box">
+                <h2>Quiz Complete!</h2>
+                <p id="final-message"></p>
+                <p id="final-score" class="score-highlight">0 / 9</p>
+                <button type="button" id="restart-btn" class="btn-primary">Play Again</button>
+
+            </div>
+        </section>
+
+
+        <!-- Public Web API Section-->
+        <section id="tip-section" class="info-section">
+            <div class="section-top">
+                <h2>Security &amp; Tech Quote (Live API)</h2>
+                <button type="button" id="new-quote-btn" class="btn-small">Refresh</button>
+            </div>
+            <p id="api-quote" class="quote-text">Loading quote from API...</p>
+
+        </section>
+
+        <!-- Local JSON Leaderboard Section-->
+        <section id="scores-section" class="info-section">
+            <div class="section-top">
+                <h2>Top Scores</h2>
+                <button type="button" id="clear-scores-btn" class="btn-small">Clear</button>
+
+            </div>
+            <div class="results-container">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Player</th>
+                            <th>Score</th>
+                        </tr>
+                    </thead>
+                    <tbody id="leaderboard-body">
+                        <tr>
+                            <td colspan="3">No scores saved yet.</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+
+        <!--Footer-->
+        <footer class="main-footer">
+            <p>CyberSafe Awareness Quiz &bull; Erick Lanchipa &bull; ITN260-601</p>
+
+        </footer>
+
+
+    </main>
+
+
+    <!-- Link to JavaScript File -->
+    <script src="js/script.js"></script>
+</body>
+</html>

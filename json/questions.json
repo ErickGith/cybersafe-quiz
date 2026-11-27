@@ -1,0 +1,146 @@
+[
+  {
+    "category": "Phishing",
+    "question": "You receive an urgent email saying your bank account is locked and asking you to click a link to verify your password. What should you do?",
+    "options": [
+      "Click the link and log in right away",
+      "Ignore the link and visit your bank's official website directly",
+      "Reply to the email asking if it is real",
+      "Forward the email to your friends"
+    ],
+    "answer": 1,
+    "explanation": "Never click login links in urgent emails. Always go directly to the official website or app."
+  },
+  {
+    "category": "Phishing",
+    "question": "Which website link is a suspicious lookalike trying to impersonate PayPal?",
+    "options": [
+      "https://paypal.com",
+      "https://paypa1-security-alert.com",
+      "https://paypal.com",
+      "https://paypal.com"
+    ],
+    "answer": 1,
+    "explanation": "Attackers replace letters with numbers—like '1' instead of 'l'—to create fake lookalike domains."
+  },
+  {
+    "category": "Phishing",
+    "question": "Someone calls claiming to be IT Support and asks for your 6-digit login verification code. What is this?",
+    "options": [
+      "Routine security maintenance",
+      "A voice phishing (vishing) scam",
+      "Automatic password reset",
+      "Account synchronization"
+    ],
+    "answer": 1,
+    "explanation": "Legitimate IT support will never ask for your password or one-time verification codes."
+  },
+  {
+    "category": "Phishing",
+    "question": "You get a text message claiming a package delivery failed and asking you to pay a $2 redelivery fee via a link. What is this called?",
+    "options": [
+      "Smishing (SMS phishing)",
+      "Encryption",
+      "Two-factor verification",
+      "Firewall filtering"
+    ],
+    "answer": 0,
+    "explanation": "Smishing uses fake text messages to steal credit card details or passwords."
+  },
+  {
+    "category": "Passwords",
+    "question": "Which of these is the safest password habit?",
+    "options": [
+      "Using your birthday followed by 123!",
+      "Using the same strong password on every website",
+      "Using a long, unique password for each account with a password manager",
+      "Writing passwords on a sticky note on your monitor"
+    ],
+    "answer": 2,
+    "explanation": "Unique, long passwords stored in a password manager prevent one breach from compromising all your accounts."
+  },
+  {
+    "category": "Passwords",
+    "question": "How does Multi-Factor Authentication (MFA / 2FA) protect your account?",
+    "options": [
+      "It makes your Wi-Fi faster",
+      "It stops hackers even if they steal your password",
+      "It blocks all spam emails",
+      "It updates your computer automatically"
+    ],
+    "answer": 1,
+    "explanation": "Even with your password, an attacker cannot log in without your second verification factor."
+  },
+  {
+    "category": "Passwords",
+    "question": "Why is reusing the same password across multiple websites risky?",
+    "options": [
+      "Websites will delete your account",
+      "If one site is breached, hackers will try that password on your email and bank",
+      "Your browser will run slower",
+      "It disables HTTPS encryption"
+    ],
+    "answer": 1,
+    "explanation": "Hackers use leaked passwords from one site to break into your other accounts."
+  },
+  {
+    "category": "Passwords",
+    "question": "Which password is the hardest for a hacker's computer to crack?",
+    "options": [
+      "Password123!",
+      "Erick2026",
+      "PurpleTiger$JumpsOver42Clouds!",
+      "qwertyuiop"
+    ],
+    "answer": 2,
+    "explanation": "Long passphrases with mixed words, numbers, and symbols take exponentially longer to crack than short passwords."
+  },
+  {
+    "category": "Network",
+    "question": "When using free public Wi-Fi at a cafe, what should you avoid unless using a VPN?",
+    "options": [
+      "Reading news articles",
+      "Checking the weather",
+      "Logging into online banking or sensitive accounts",
+      "Searching for local restaurants"
+    ],
+    "answer": 2,
+    "explanation": "Public Wi-Fi networks are often unencrypted, making it easier for attackers nearby to intercept data."
+  },
+  {
+    "category": "Network",
+    "question": "Why should you install software and browser updates quickly?",
+    "options": [
+      "They fix security flaws that hackers use to install malware",
+      "They give you free cloud storage",
+      "They turn off all website cookies",
+      "They boost your internet speed"
+    ],
+    "answer": 0,
+    "explanation": "Updates contain important security patches that close vulnerabilities."
+  },
+  {
+    "category": "Network",
+    "question": "What does the 'S' in HTTPS stand for?",
+    "options": [
+      "Server",
+      "Standard",
+      "Secure",
+      "System"
+    ],
+    "answer": 2,
+    "explanation": "HTTPS means Hypertext Transfer Protocol Secure—your connection to the website is encrypted."
+  },
+  {
+    "category": "Network",
+    "question": "You find an unlabeled USB flash drive in a parking lot. What is the safest thing to do?",
+    "options": [
+      "Plug it into your computer to see who owns it",
+      "Do not plug it in; turn it in to security or IT",
+      "Copy the files onto your desktop first",
+      "Plug it into a school or work computer"
+    ],
+    "answer": 1,
+    "explanation": "Unknown USB drives can automatically run malicious software the moment they are plugged in."
+  }
+]
