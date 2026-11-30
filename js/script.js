@@ -40,7 +40,7 @@ async function fetchQuixData() {
 // 3. Fetch Live quote from Web API
 async function  fetchQuoteData() {
     try {
-            const res = await fetch("https:dummyjson.com" + "/quotes/random");
+            const res = await fetch("https://dummyjson.com" + "/quotes/random");
             const data = await res.json();
             $("#api-quote").textContent = `"${data.quote}" - ${data.author}`;
         } catch (error) {
